@@ -42,7 +42,7 @@ static struct shellcore_patch shellcore_patches_1140_retail[] = {
     {0x3151FA, "\x90\xe9", 2}, // PS4 PKG Installer Patch 3
     {0x31528D, "\x90\xe9", 2}, // PS5 PKG Installer Patch 3
     {0x7620B8, "\xeb", 1}, // PS4 PKG Installer Patch 4
-    {0x7620B8, "\xeb", 1}, // PS5 PKG Installer Patch 4
+    {0x765B12, "\xeb", 1}, // PS5 PKG Installer Patch 4
     {0x769720, "\x48\x31\xc0\xc3", 4}, // PKG Installer
 };
 
